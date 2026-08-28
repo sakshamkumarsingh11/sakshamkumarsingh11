@@ -14,14 +14,14 @@
 
 ## About Me
 
-I'm a **2nd-year B.Tech student** building strong CS fundamentals across backend systems, machine learning, and cloud infrastructure. I prefer shipping real projects over toy demos — and I believe consistency beats talent, every single time.
+I'm a **3rd-year B.Tech student** focused on building end-to-end AI systems — from raw data to deployed, production-ready models. My core interests lie in **Machine Learning**, **Deep Learning**, and applied **Generative AI**, backed by a solid backend engineering foundation and growing expertise in **AWS Cloud**.
 
-- Currently exploring **Deep Learning** and **scalable distributed systems**
-- Strong foundation in **DSA (C++)** — active on LeetCode & GFG
-- Hands-on with **end-to-end ML & AI pipelines** — data to deployment
-- Backend-first mindset: **Spring Boot**, **Node.js**, **MERN Stack**
-- Exploring **AWS Cloud** — on the path to certification
-- Building in public, breaking things, learning faster
+- Building **end-to-end ML & DL pipelines** — data → model → deployment
+- Exploring **Generative AI** and LLM-powered applications
+- Growing hands-on expertise in **AWS Cloud** — certification in progress
+- Backend engineering with **Spring Boot**, **Node.js**, and the **MERN Stack**
+- Solid CS fundamentals (DSA in C++) underpinning the work
+- Focused on shipping real, working systems over toy demos
 
 <br clear="right"/>
 
@@ -101,19 +101,6 @@ I'm a **2nd-year B.Tech student** building strong CS fundamentals across backend
 
 <img align="right" width="340" src="https://user-images.githubusercontent.com/74038190/212749171-b84692a8-2b04-4e3b-93ca-ac14705da224.gif"/>
 
-### ChurnSense — Customer Churn Prediction System
-> End-to-end ML pipeline for customer churn prediction with a business-focused interface.
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=plastic&logo=github&logoColor=white)](https://github.com/sakshamkumarsingh11/Multi-churn-prediction-application)
-[![Live Demo](https://img.shields.io/badge/%20Live%20Demo-FFC107?style=plastic&logo=vercel&logoColor=black)](https://multi-churn-prediction-application-6sjrhfmkf.vercel.app/) 
-
-- Applied **SMOTE** to handle class imbalance in production data
-- Trained & compared **Random Forest** and **XGBoost** models
-- Evaluated using **ROC Curve** & **Precision-Recall** analysis
-- Designed with business stakeholders in mind — not just accuracy metrics
-
----
-
 ### NeuroAI — AI-Powered TBI Rehabilitation Platform
 > End-to-end AI ecosystem for early hemorrhage detection and intelligent speech rehabilitation.
 
@@ -138,7 +125,22 @@ I'm a **2nd-year B.Tech student** building strong CS fundamentals across backend
 - **GitHub Repository Analysis** — project summarization & tech stack extraction via GitIngest
 - **Resume Generator** with PDF export, GitHub integration & job description tailoring
 - Full-stack: **React + Vite + Tailwind** frontend, **Node.js/Express** API layer, **FastAPI** backend; powered by **Groq API** & **Google Gemini**
+
 ---
+
+### ChurnSense — Customer Churn Prediction System
+> End-to-end ML pipeline for customer churn prediction with a business-focused interface.
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=plastic&logo=github&logoColor=white)](https://github.com/sakshamkumarsingh11/Multi-churn-prediction-application)
+[![Live Demo](https://img.shields.io/badge/%20Live%20Demo-FFC107?style=plastic&logo=vercel&logoColor=black)](https://multi-churn-prediction-application-6sjrhfmkf.vercel.app/) 
+
+- Applied **SMOTE** to handle class imbalance in production data
+- Trained & compared **Random Forest** and **XGBoost** models
+- Evaluated using **ROC Curve** & **Precision-Recall** analysis
+- Designed with business stakeholders in mind — not just accuracy metrics
+
+---
+
 ### ConvoCloud — Full-Stack Cloud App
 > Cloud-based chat application with full backend and deployment workflow.
 > 
