@@ -101,6 +101,19 @@ I'm a **3rd-year B.Tech student** focused on building end-to-end AI systems — 
 
 <img align="right" width="340" src="https://user-images.githubusercontent.com/74038190/212749171-b84692a8-2b04-4e3b-93ca-ac14705da224.gif"/>
 
+### Oasis — Marine Oil Spill Detection, Drift Tracing & Vessel Attribution
+> Modular geospatial intelligence pipeline that turns a satellite-observed oil spill into an explainable, evidence-traceable investigation. SIH 2026 Finalist project.
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/sakshamkumarsingh11/Oasis)
+
+- **PyTorch U-Net** segmentation of Sentinel-1 SAR imagery into pixel-wise oil-spill masks, followed by **OpenCV/GeoPandas** geometry extraction (area, perimeter, centroid, polygon extent)
+- **Physics-based drift engine** using **ERA5** wind and **Copernicus Marine** ocean-current data for hindcasting spill origin and forecasting future spread with uncertainty
+- **AIS spatiotemporal correlation** — filters historical vessel trajectories around the estimated origin, then applies evidence-feature engineering and weighted scoring for defensible vessel ranking
+- **Confidence/data-quality layer** that withholds attribution when evidence coverage is insufficient
+- Interactive **Streamlit + Folium/Leaflet** dashboard surfacing masks, drift, ranked vessels, and confidence
+
+---
+
 ### NeuroAI — AI-Powered TBI Rehabilitation Platform
 > End-to-end AI ecosystem for early hemorrhage detection and intelligent speech rehabilitation.
 
@@ -138,17 +151,6 @@ I'm a **3rd-year B.Tech student** focused on building end-to-end AI systems — 
 - Trained & compared **Random Forest** and **XGBoost** models
 - Evaluated using **ROC Curve** & **Precision-Recall** analysis
 - Designed with business stakeholders in mind — not just accuracy metrics
-
----
-
-### ConvoCloud — Full-Stack Cloud App
-> Cloud-based chat application with full backend and deployment workflow.
-> 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=plastic&logo=github&logoColor=white)](https://github.com/sakshamkumarsingh11/ConvoCloud)
-[![Live](https://img.shields.io/badge/Live-FFC107?style=plastic&logo=render&logoColor=black)](https://convocloud-5.onrender.com)
-> 
-- Full-stack **MERN** architecture with backend-first design
-- Deployed on **Render** with production-ready configuration
 
 <br clear="right"/>
 
@@ -217,9 +219,9 @@ I'm a **3rd-year B.Tech student** focused on building end-to-end AI systems — 
 | Status | Course | Platform | Topics Covered |
 |--------|--------|----------|---------------|
 | ✅ **Completed** | [Complete Machine Learning & Data Science — Zero to Mastery](https://www.udemy.com/course/complete-machine-learning-and-data-science-zero-to-mastery/) | ![Udemy](https://img.shields.io/badge/Udemy-A435F0?style=flat-square&logo=udemy&logoColor=white) | Supervised Learning, Feature Engineering, Scikit-learn, Pandas, EDA, Model Evaluation, End-to-End Projects |
-| 🔄 **In Progress** | [Deep Learning A-Z 2026: Neural Networks, AI, AWS & LLMs](https://www.udemy.com/course/deeplearning/) | ![Udemy](https://img.shields.io/badge/Udemy-A435F0?style=flat-square&logo=udemy&logoColor=white) | ANNs, CNNs, RNNs, LSTMs, GANs, NLP, LLMs, AWS SageMaker |
+| ✅ **Completed** | [Deep Learning A-Z 2026: Neural Networks, AI, AWS & LLMs](https://www.udemy.com/course/deeplearning/) | ![Udemy](https://img.shields.io/badge/Udemy-A435F0?style=flat-square&logo=udemy&logoColor=white) | ANNs, CNNs, RNNs, LSTMs, GANs, NLP, LLMs, AWS SageMaker |
 | 📌 **Planned** | NLP & Transformers (Hugging Face) | Self-directed | BERT, GPT architecture, Fine-tuning, Agents |
-| 📌 **Planned** | MLOps & Model Serving | Self-directed | MLflow, FastAPI, Docker, CI/CD for ML |
+| ✅ **Completed** | MLOps & Model Serving | Self-directed | MLflow, FastAPI, Docker, CI/CD for ML |
 
 </div>
 
@@ -230,20 +232,21 @@ ML Foundations          ██████████████████�
 Supervised Learning     ████████████████████  100%  ✅ ZTM Certified
 Feature Engineering     ███████████████░░░░░   75%
 Model Evaluation        ████████████████████  100%  ✅ ZTM Certified
-Deep Learning (ANNs)    ███████████████░░░░░   75%  🔄 DL A-Z In Progress
-Deep Learning (CNNs)    ██████████████░░░░░░   70%  🔄 DL A-Z In Progress
-RNNs / LSTMs           ████████░░░░░░░░░░░░   40%  🔄 DL A-Z In Progress
-GANs                    █████░░░░░░░░░░░░░░░   25%  🔄 DL A-Z Upcoming
+Deep Learning (ANNs)    ████████████████████  100%  ✅ DL A-Z Certified
+Deep Learning (CNNs)    ████████████████████  100%  ✅ DL A-Z Certified
+RNNs / LSTMs           ████████████████████  100%  ✅ DL A-Z Certified
+GANs                    ████████████████████  100%  ✅ DL A-Z Certified
 NLP / Transformers      ████████░░░░░░░░░░░░   40%  📌 Next Focus
-LLMs / GenAI           ████░░░░░░░░░░░░░░░░   20%  📌 Roadmap
+LLMs / GenAI           ████████████░░░░░░░░   60%  🔄 In Progress
 Reinforcement Learning  ███░░░░░░░░░░░░░░░░░   15%  📌 Roadmap
+MLOps                   ████████████████████  100%  ✅ Completed
 ```
 
 ### Techniques in My Arsenal
 - **Classification** — Logistic Regression, Random Forest, XGBoost, SVM
 - **Imbalanced Learning** — SMOTE, class weighting, threshold tuning
 - **Deep Learning** — ANNs, CNNs (image classification), Dense networks
-- **Sequence Models** — RNNs, LSTMs — currently learning via DL A-Z
+- **Sequence Models** — RNNs, LSTMs — completed via DL A-Z
 - **Evaluation** — ROC-AUC, Precision-Recall, Confusion Matrix, F1-Score
 - **Deployment** — HuggingFace Spaces, Vercel, REST API wrapping models
 
