@@ -20,7 +20,7 @@ I'm a **3rd-year B.Tech (CSE) student** who builds complete AI systems, not toy 
 - **#1 on the visible leaderboard**, Kaggle Bulldozer Price Prediction (0.141 RMSLE)
 - Ship full products: model → API → frontend → deployment, not just training scripts
 - Backend engineering with **Spring Boot**, **Node.js**, and the **MERN stack**
-- Active competitive programmer — 300+ problems solved in C++
+- Active competitive programmer — 600+ problems solved in C++
 
 <br clear="right"/>
 
